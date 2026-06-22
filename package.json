@@ -17,10 +17,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git://github.com/jaredhanson/passport-facebook.git"
+    "url": "git+https://github.com/jaredhanson/passport-facebook.git"
   },
   "bugs": {
-    "url": "http://github.com/jaredhanson/passport-facebook/issues"
+    "url": "https://github.com/jaredhanson/passport-facebook/issues"
   },
   "funding": {
     "type": "github",
